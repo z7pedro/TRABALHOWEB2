@@ -1,0 +1,67 @@
+/* Fundo geral (verde) */
+body {
+  background-color: rgb(186, 210, 232);
+  margin: 0;
+  text-align: center;
+  border: 100px;
+  color: rgb(255, 0, 0);
+  margin: 0;
+}
+
+/* Galeria (fica sobre o fundo verde) */
+.galeria {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 40px 0;
+}
+
+/* Cada coluna */
+.coluna {
+  text-align: center;
+}
+
+/* As imagens */
+.coluna img {
+  width: 200px;
+  height: auto;
+  border-radius: 10px;
+  border: 3px solid rgb(37, 36, 36);
+  box-shadow: 5px 5px 15px rgb(232, 0, 0);
+
+}
+.faixa {
+  border: 2px solid rgb(37, 36, 36);
+  padding: 20px;
+  margin: 20px 0;
+  background-color: rgb(31, 156, 201);
+  box-shadow: 5px 5px 5px rgb(233, 17, 92);
+}
+
+.conteudo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  padding: 40px 0;
+  position: static;
+
+}
+
+.guitarra1 {
+  height: 400px;
+  border: 5px solid rgb(0, 0, 0);
+  border-radius: 10px;  
+}
+
+.guitarra2 {
+  height: 400px;
+  border: 5px solid rgb(0, 0, 0);
+  border-radius: 10px;
+}
+
+.guitarra3 {
+  height: 400px;
+  border: 5px solid rgb(0, 0, 0);
+  border-radius: 10px;
+}
